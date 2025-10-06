@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trung Thu Của Riêng Em</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+    
+    <div class="container">
+        <header>
+            <h1>Trung Thu Của Riêng Em</h1>
+            <div class="subtitle">Một mùa trăng rằm ấm áp và ngọt ngào</div>
+            
+            <div class="moon-container">
+                <div class="moon">
+                    <div class="moon-crater"></div>
+                    <div class="moon-crater"></div>
+                    <div class="moon-crater"></div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="lanterns">
+            <div class="lantern">
+                <div class="lantern-decoration"></div>
+            </div>
+            <div class="lantern">
+                <div class="lantern-decoration"></div>
+            </div>
+            <div class="lantern">
+                <div class="lantern-decoration"></div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="greeting">Chúc bạn ngày Trung Thu vui vẻ!</div>
+        </div>
+        
+        <!-- Phần ảnh upload -->
+        <div class="photo-section">
+           <div class="photo-frame" id="photoDisplay">
+    <input type="file" id="photoUpload" accept="image/*">
+    <!-- THÊM ẢNH CỦA BẠN VÀO ĐÂY -->
+    <img src="assets/ha.jpg" alt="Ảnh của bạn" style="width: 100%; height: 100%; object-fit: cover; border-radius: 14px;">
+    
+</div>
+        </div>
+        
+        <div class="cute-images">
+            <div class="cute-image">
+                <div class="cute-image-content">
+                    <i class="fas fa-moon"></i>
+                </div>
+            </div>
+            <div class="cute-image">
+                <div class="cute-image-content">
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+            <div class="cute-image">
+                <div class="cute-image-content">
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="icons-container">
+            <div class="icon"><i class="fas fa-moon"></i></div>
+            <div class="icon"><i class="fas fa-star"></i></div>
+            <div class="icon"><i class="fas fa-heart"></i></div>
+            <div class="icon"><i class="fas fa-candy-cane"></i></div>
+            <div class="icon"><i class="fas fa-gift"></i></div>
+        </div>
+        
+        <div class="rabbits">
+            <div class="rabbit">
+                <div class="rabbit-body"></div>
+                <div class="rabbit-head">
+                    <div class="rabbit-ear left"></div>
+                    <div class="rabbit-ear right"></div>
+                    <div class="rabbit-eye left"></div>
+                    <div class="rabbit-eye right"></div>
+                    <div class="rabbit-nose"></div>
+                </div>
+            </div>
+            <div class="rabbit">
+                <div class="rabbit-body"></div>
+                <div class="rabbit-head">
+                    <div class="rabbit-ear left"></div>
+                    <div class="rabbit-ear right"></div>
+                    <div class="rabbit-eye left"></div>
+                    <div class="rabbit-eye right"></div>
+                    <div class="rabbit-nose"></div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Trung Thu 2025 - Một sản phẩm từ trái tim</p>
+        </footer>
+    </div>
+    
+    <div class="music-control" id="musicControl">
+        <i class="fas fa-play"></i>
+    </div>
+    
+    <!-- Nhạc nền -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-happy-dreams-17.mp3" type="audio/mpeg">
+        Trình duyệt của bạn không hỗ trợ phát nhạc.
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
